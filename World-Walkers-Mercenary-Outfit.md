@@ -8,15 +8,16 @@ Office locations
 Rank in the Guild is broken into 2 groups.  Admin rank and Member rank.
 
 Admin rank individuals are full time employees by the guild and are the only ones authorized to make contractual agreements.
-Ranks
-> Private
-> Corporal
-> Sergeant
-> ---
-> Lieutenant
-> Captain
-> Major
-> Colonel
+Rank | Job
+-----|-----
+Private| Interns and pages
+Corporal| clerical staff
+Sergeant| support staff (mages, engineers)
+---
+Lieutenant| Manager
+Captain| Office head
+Major| regional director
+Colonel| Organization head
 > General
 
 Member ranks are based on completion of Guild accepted missions.  Increasing rank gives better support from the guild.
