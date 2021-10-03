@@ -13,7 +13,6 @@ Rank | Job
 Private| Interns and pages
 Corporal| clerical staff
 Sergeant| support staff (mages, engineers)
----
 Lieutenant| Manager
 Captain| Office head
 Major| regional director
