@@ -1,6 +1,6 @@
 # Organizations
-> Mercenary
-> Political
-> Law Enforcement
-> Criminal
-> Trade
+* Mercenary
+* Political
+* Law Enforcement
+* Criminal
+* Trade
