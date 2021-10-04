@@ -23,7 +23,7 @@ Member ranks are based on completion of Guild accepted missions.  Increasing ran
 Rank   | Cr | Benefits
 -------|----|---------
 Air |no contribution |  ...
-Lead | complete trains | Use of guild hiring and services
+Lead | complete orientation training | Use of guild hiring and services, purchase guild branded armor at 10% discount
 Brass | CR3 completed | 10% equipment discount, Purchase working goods 15%
 Silver | CR10 complete | 15% equipment discount, purchase working goods 20%
 Gold | CR25 completed | Free starship docking, +10% ship DP
