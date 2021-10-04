@@ -24,7 +24,7 @@ Rank   | Cr | Benefits
 -------|----|---------
 Air |no contribution |  ...
 Lead | complete orientation training | Use of guild hiring and services, purchase guild branded armor at 10% discount
-Brass | CR3 completed | 10% equipment discount, Purchase working goods 15%
-Silver | CR10 complete | 15% equipment discount, purchase working goods 20%
+Brass | CR3 completed | 10% combat equipment discount, Guild purchase working loot at 15%
+Silver | CR10 complete | 15% combat equipment discount, Guild purchase working loot at 20%
 Gold | CR25 completed | Free starship docking, +10% ship DP
 Platinum | CR30 completed | ...
